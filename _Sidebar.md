@@ -1,2 +1,2 @@
-Item 1
-Item2
+*Item 1
+*Item 2
